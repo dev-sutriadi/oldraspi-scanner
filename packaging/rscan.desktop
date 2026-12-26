@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Ruztpi Scanner
+Comment=Pindai dokumen ke PDF dengan OCR
+Comment[en]=Scan documents to PDF with OCR
+Exec=rscan
+Icon=ruztpi-scanner
+Terminal=false
+Categories=Graphics;Office;

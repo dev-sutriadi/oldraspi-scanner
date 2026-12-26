@@ -1,0 +1,25 @@
+[package]
+name = "rscan"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Ruztpi Scanner: pindai dokumen ke PDF dengan OCR di Raspberry Pi 1 (X11)"
+license = "MIT"
+publish = false
+
+[dependencies]
+jpeg-decoder = { version = "0.3", default-features = false }
+jpeg-encoder = "0.7"
+libc = "0.2"
+ruztpi-dialog = { git = "https://github.com/dev-sutriadi/oldraspi-common", tag = "v0.10.0" }
+ruztpi-icons = { git = "https://github.com/dev-sutriadi/oldraspi-common", tag = "v0.10.0" }
+ruztpi-text = { git = "https://github.com/dev-sutriadi/oldraspi-common", tag = "v0.10.0" }
+ruztpi-ui = { git = "https://github.com/dev-sutriadi/oldraspi-common", tag = "v0.10.0" }
+x11rb = { version = "0.13", default-features = false }
+
+[profile.release]
+opt-level = 2
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
